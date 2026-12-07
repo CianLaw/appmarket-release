@@ -1,10 +1,10 @@
 {
-  "tag": "v4.2.0",
-  "versionCode": 4200,
-  "versionName": "4.2.0",
-  "name": "AppMarket 4.2.0",
-  "apk_url": "https://aka.doubaocdn.com/s/mgyOf5Bs2I",
-  "sha256": "e7117de02cde9af6f12a8de619ef9c654360dd69d3679a285856c80e68cb8d9a",
-  "size": 45275275,
-  "notes": "41 条商业应用中 25 条改为官方 APK 直链站内下载，16 条没有可验证直链的在 App 内嵌官方下载页，不再跳外部浏览器；下载进度、系统安装器和 Android 14 安装权限链路同步接入。"
+  "tag": "v4.2.1",
+  "versionCode": 4210,
+  "versionName": "4.2.1",
+  "name": "AppMarket 4.2.1",
+  "apk_url": "https://aka.doubaocdn.com/s/sivsxpd0wa",
+  "sha256": "5cd76f46526fdcb29fc7e7a96cc69182301c109faab7c35d91f9faa4d4d25f38",
+  "size": 45275527,
+  "notes": "关键交互加入触觉反馈：底栏页签与搜索、打开应用、收藏、设置切换、下载开始、下载完成、安装完成、未知来源授权与失败提示。轻触跟随系统触感开关，下载完成/失败使用短波形，650ms 防重复。"
 }
