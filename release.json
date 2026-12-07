@@ -1,11 +1,11 @@
 {
-  "tag": "v4.3.0",
-  "versionCode": 4300,
-  "versionName": "4.3.0",
-  "name": "AppMarket 4.3.0",
-  "apk_url": "https://aka.doubaocdn.com/s/CoxVFT2r78",
-  "sha256": "a2f4377402bcca688f662faa79f827c0898ae12060b9da7f6bdcd10c623a47c1",
-  "size": 45533571,
-  "notes": "全链路中英双语适配：41 条商业应用补齐英文名称、简介与详情；4717 条开源目录补入 F-Droid 官方英文名、中文名与完整中文描述；英文模式全部界面、应用名、简介与描述零中文，中文模式详情不再展开英文原文；内嵌官方下载页、系统通知与安装提示同步跟随语言。",
-  "notes_en": "Full-stack Chinese/English localization: all 41 commercial apps now have English names, summaries and descriptions; 4,717 open-source entries gained official F-Droid English/Chinese names and fuller Chinese descriptions; English mode has zero Chinese across UI, app names, summaries and descriptions, while Chinese mode no longer reveals English originals; the in-app official download page, notifications and install prompts follow the selected language."
+  "tag": "v4.4.0",
+  "versionCode": 4400,
+  "versionName": "4.4.0",
+  "name": "AppMarket 4.4.0",
+  "apk_url": "https://aka.doubaocdn.com/s/SYdcqT7UQP",
+  "sha256": "ca1944356298ffd792ea4a2a84933871e344b852140792c5a542a0049d5915ff",
+  "size": 46500238,
+  "notes": "应用内下载安装重构：商业应用与开源应用统一走 OkHttp 前台服务下载，支持 .part 临时文件、Range 断点续传、暂停/继续、实时进度/速度/剩余时间与 2 并发队列；下载后校验 Content-Length、包名、SHA-256、minSdk 与已安装签名，再用 FileProvider 拉起系统安装器；16 条内嵌官网应用由 DownloadListener 接住 APK，失败可重试内嵌下载或浏览器兜底；详情页按钮覆盖连接、下载、暂停、校验、安装、已安装与失败重试状态。",
+  "notes_en": "In-app download and install rebuilt: commercial and open-source apps share an OkHttp foreground-service downloader with .part temp files, Range resume, pause/continue, live progress/speed/ETA and a two-task queue; downloads are checked for Content-Length, package name, SHA-256, minSdk and installed signature before FileProvider opens the system installer; the 16 embedded-official-page apps catch APKs via DownloadListener, with retry or browser fallback; the detail CTA now covers connecting, downloading, paused, verifying, installing, installed and retry states."
 }
