@@ -1,10 +1,10 @@
 {
-  "tag": "v4.1.0",
-  "versionCode": 4100,
-  "versionName": "4.1.0",
-  "name": "AppMarket 4.1.0",
-  "apk_url": "https://aka.doubaocdn.com/s/CSfoIrXMf7",
-  "sha256": "1a4860be14d8da842e899cc7d16ab8005d1c75c1f15ac3cd001f66476da164f9",
-  "size": 45253607,
-  "notes": "底栏「设置」改为「我的」：顶部右上角齿轮进入设置子页；我的页含本地用户、下载记录、收藏夹、应用更新、已安装应用、浏览历史、帮助与反馈、检查更新、关于我们。详情页新增星标收藏，浏览历史与收藏本地保存。"
+  "tag": "v4.2.0",
+  "versionCode": 4200,
+  "versionName": "4.2.0",
+  "name": "AppMarket 4.2.0",
+  "apk_url": "https://aka.doubaocdn.com/s/mgyOf5Bs2I",
+  "sha256": "e7117de02cde9af6f12a8de619ef9c654360dd69d3679a285856c80e68cb8d9a",
+  "size": 45275275,
+  "notes": "41 条商业应用中 25 条改为官方 APK 直链站内下载，16 条没有可验证直链的在 App 内嵌官方下载页，不再跳外部浏览器；下载进度、系统安装器和 Android 14 安装权限链路同步接入。"
 }
