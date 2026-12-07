@@ -3,8 +3,8 @@
   "versionCode": 3900,
   "versionName": "3.9.0",
   "name": "AppMarket 3.9.0",
-  "apk_url": "https://aka.doubaocdn.com/s/SXG3VFFpFJ",
-  "sha256": "8f01da40f3abe6ef17b4db53fb7daed6412973c714d6c9c9a6133975863d8f4b",
+  "apk_url": "https://aka.doubaocdn.com/s/P5NVFEpXZg",
+  "sha256": "4053ee0d70378b808c6279440ed5c8890be66897731ff7e9627d6f229a5dcd31",
   "size": 43255117,
   "notes": "液态玻璃悬浮底栏原样移植：Miuix 0.9.4 drawBackdrop 真实采样、AGSL 折射、vibrancy、内阴影、拖拽吸附、倾斜高光；4 tab + 角标 + 独立搜索圆钮。应用内更新改用 raw + GitHub API 兜底。"
 }
