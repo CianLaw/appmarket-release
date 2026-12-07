@@ -1,10 +1,11 @@
 {
-  "tag": "v4.2.1",
-  "versionCode": 4210,
-  "versionName": "4.2.1",
-  "name": "AppMarket 4.2.1",
-  "apk_url": "https://aka.doubaocdn.com/s/sivsxpd0wa",
-  "sha256": "5cd76f46526fdcb29fc7e7a96cc69182301c109faab7c35d91f9faa4d4d25f38",
-  "size": 45275527,
-  "notes": "关键交互加入触觉反馈：底栏页签与搜索、打开应用、收藏、设置切换、下载开始、下载完成、安装完成、未知来源授权与失败提示。轻触跟随系统触感开关，下载完成/失败使用短波形，650ms 防重复。"
+  "tag": "v4.3.0",
+  "versionCode": 4300,
+  "versionName": "4.3.0",
+  "name": "AppMarket 4.3.0",
+  "apk_url": "https://aka.doubaocdn.com/s/CoxVFT2r78",
+  "sha256": "a2f4377402bcca688f662faa79f827c0898ae12060b9da7f6bdcd10c623a47c1",
+  "size": 45533571,
+  "notes": "全链路中英双语适配：41 条商业应用补齐英文名称、简介与详情；4717 条开源目录补入 F-Droid 官方英文名、中文名与完整中文描述；英文模式全部界面、应用名、简介与描述零中文，中文模式详情不再展开英文原文；内嵌官方下载页、系统通知与安装提示同步跟随语言。",
+  "notes_en": "Full-stack Chinese/English localization: all 41 commercial apps now have English names, summaries and descriptions; 4,717 open-source entries gained official F-Droid English/Chinese names and fuller Chinese descriptions; English mode has zero Chinese across UI, app names, summaries and descriptions, while Chinese mode no longer reveals English originals; the in-app official download page, notifications and install prompts follow the selected language."
 }
