@@ -1,11 +1,11 @@
 {
-  "tag": "v4.4.0",
-  "versionCode": 4400,
-  "versionName": "4.4.0",
-  "name": "AppMarket 4.4.0",
-  "apk_url": "https://aka.doubaocdn.com/s/Eh1JL4APDY",
-  "sha256": "9385449e8282cb05649e405762f92d49e4ec39f36ad1dd96f473ed1027f83e68",
-  "size": 46500238,
-  "notes": "应用内下载安装重构：商业应用与开源应用统一走 OkHttp 前台服务下载，支持 .part 临时文件、Range 断点续传、暂停/继续、实时进度/速度/剩余时间与 2 并发队列；下载后校验 Content-Length、包名、SHA-256、minSdk 与已安装签名，再用 FileProvider 拉起系统安装器；16 条内嵌官网应用由 DownloadListener 接住 APK，失败可重试内嵌下载或浏览器兜底；详情页按钮覆盖连接、下载、暂停、校验、安装、已安装与失败重试状态。",
-  "notes_en": "In-app download and install rebuilt: commercial and open-source apps share an OkHttp foreground-service downloader with .part temp files, Range resume, pause/continue, live progress/speed/ETA and a two-task queue; downloads are checked for Content-Length, package name, SHA-256, minSdk and installed signature before FileProvider opens the system installer; the 16 embedded-official-page apps catch APKs via DownloadListener, with retry or browser fallback; the detail CTA now covers connecting, downloading, paused, verifying, installing, installed and retry states."
+  "tag": "v4.4.1",
+  "versionCode": 4401,
+  "versionName": "4.4.1",
+  "name": "AppMarket 4.4.1",
+  "apk_url": "https://aka.doubaocdn.com/s/K2ueeK2Uhf",
+  "sha256": "901b7c1e8e36c16de0cf46a2ec6b47d2a20bfec1d1478ceed692a9fe2522720c",
+  "size": 46500966,
+  "notes": "底栏三级降级兜底：Compose 液态玻璃底座用 onDrawSurface 真实绘制作为健康信号，3 秒未绘制切普通背景版，非 blur 版也失败或 ComposeView 挂载失败时恢复 HTML 底栏；WebView 重建后重新上报 ready。41 条商业应用补齐增量 official-apk.js（25 DIRECT / 16 WEBVIEW，无空值），详情页统一 withApk 读取，安装按钮按直链、内嵌官网页、浏览器三级判定；内嵌页新增 8 秒未拦到 APK 的兜底。",
+  "notes_en": "Three-level bottom-bar fallback: the Compose liquid-glass surface reports health only when onDrawSurface actually runs; after 3 seconds it switches to a plain background bar, and if that also fails or ComposeView cannot mount, the HTML bar is restored; WebView rebuilds re-report ready. All 41 commercial apps now have an incremental official-apk.js (25 DIRECT / 16 WEBVIEW, no gaps), detail pages read through withApk, and the install CTA follows direct link, embedded official page, browser order; the embedded page now falls back after 8 seconds without an APK."
 }
