@@ -3,8 +3,8 @@
   "versionCode": 4400,
   "versionName": "4.4.0",
   "name": "AppMarket 4.4.0",
-  "apk_url": "https://aka.doubaocdn.com/s/S6VMMybJFl",
-  "sha256": "8d9909092b12a161eee93e7ff7a5d03a44f5ab630f016925b2b8f8df3739306a",
+  "apk_url": "https://aka.doubaocdn.com/s/Eh1JL4APDY",
+  "sha256": "9385449e8282cb05649e405762f92d49e4ec39f36ad1dd96f473ed1027f83e68",
   "size": 46500238,
   "notes": "应用内下载安装重构：商业应用与开源应用统一走 OkHttp 前台服务下载，支持 .part 临时文件、Range 断点续传、暂停/继续、实时进度/速度/剩余时间与 2 并发队列；下载后校验 Content-Length、包名、SHA-256、minSdk 与已安装签名，再用 FileProvider 拉起系统安装器；16 条内嵌官网应用由 DownloadListener 接住 APK，失败可重试内嵌下载或浏览器兜底；详情页按钮覆盖连接、下载、暂停、校验、安装、已安装与失败重试状态。",
   "notes_en": "In-app download and install rebuilt: commercial and open-source apps share an OkHttp foreground-service downloader with .part temp files, Range resume, pause/continue, live progress/speed/ETA and a two-task queue; downloads are checked for Content-Length, package name, SHA-256, minSdk and installed signature before FileProvider opens the system installer; the 16 embedded-official-page apps catch APKs via DownloadListener, with retry or browser fallback; the detail CTA now covers connecting, downloading, paused, verifying, installing, installed and retry states."
