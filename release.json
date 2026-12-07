@@ -1,10 +1,10 @@
 {
-  "tag": "v3.8.2",
-  "versionCode": 3802,
-  "versionName": "3.8.2",
-  "name": "AppMarket 3.8.2",
-  "apk_url": "https://aka.doubaocdn.com/s/u3zTjdHeXs",
-  "sha256": "b50076c6d763a3d67a0cadff8122fe12066fa1d9467e74a42773379aa843ed3e",
-  "size": 27477389,
-  "notes": "应用内更新已启用；设置页可直接检查、下载并拉起系统安装器。底部导航继续使用玻璃胶囊。"
+  "tag": "v3.9.0",
+  "versionCode": 3900,
+  "versionName": "3.9.0",
+  "name": "AppMarket 3.9.0",
+  "apk_url": "https://aka.doubaocdn.com/s/Ok4raqtJ67",
+  "sha256": "9e61d0cf6a503c6ba3eaf6149ef707fb1af9f13479926428f846ebc6cc7af8b7",
+  "size": 43255117,
+  "notes": "液态玻璃悬浮底栏原样移植：Miuix 0.9.4 drawBackdrop 真实采样、AGSL 折射、vibrancy、内阴影、拖拽吸附、倾斜高光；4 tab + 角标 + 独立搜索圆钮。应用内更新改用 raw + GitHub API 兜底。"
 }
