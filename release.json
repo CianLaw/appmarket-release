@@ -1,10 +1,10 @@
 {
-  "tag": "v3.9.0",
-  "versionCode": 3900,
-  "versionName": "3.9.0",
-  "name": "AppMarket 3.9.0",
-  "apk_url": "https://aka.doubaocdn.com/s/hBUmzj6aaE",
-  "sha256": "2c1a95d3d7f89e409489daa594174495962ef23a6036b1f7c2690cf49ea70bcf",
-  "size": 43255129,
-  "notes": "液态玻璃悬浮底栏原样移植：Miuix 0.9.4 drawBackdrop 真实采样、AGSL 折射、vibrancy、内阴影、拖拽吸附、倾斜高光；4 tab + 角标 + 独立搜索圆钮。修复自更新页 SELF_UPDATE_URL 未定义导致的检查失败。"
+  "tag": "v4.0.0",
+  "versionCode": 4000,
+  "versionName": "4.0.0",
+  "name": "AppMarket 4.0.0",
+  "apk_url": "https://aka.doubaocdn.com/s/BTQVZY23VC",
+  "sha256": "a8a2a1b3680398be75fac3199a30a1b4807ec8ecf6fa7b3e2f618001fc8dfde7",
+  "size": 45245443,
+  "notes": "全应用中文 / 英文双语：设置 → 应用语言 → 中文 / 英文；界面、应用名称、简介、智能摘要、关于、下载/安装提示、通知与原生底栏同步切换。关于卡片改为默认折叠，点击展开、再点收起，保留原文入口。"
 }
