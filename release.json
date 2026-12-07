@@ -3,7 +3,8 @@
   "versionCode": 3801,
   "versionName": "3.8.1",
   "name": "AppMarket 3.8.1",
-  "apk_url": "https://aka.doubaocdn.com/s/dqWqQCgD5v",
-  "size": 28200000,
-  "notes": "AppMarket 3.8.1 应用内更新通道已启用。"
+  "apk_url": "https://aka.doubaocdn.com/s/3rGEwXl8lp",
+  "sha256": "c71e26e4436a85e41da68a8733b80d728f56130009bcc2c0b53168ecf5be5a79",
+  "size": 27476777,
+  "notes": "应用内更新已启用；设置页可直接检查、下载并拉起系统安装器。底部导航继续使用玻璃胶囊。"
 }
