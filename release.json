@@ -3,8 +3,8 @@
   "versionCode": 4401,
   "versionName": "4.4.1",
   "name": "AppMarket 4.4.1",
-  "apk_url": "https://aka.doubaocdn.com/s/K2ueeK2Uhf",
-  "sha256": "901b7c1e8e36c16de0cf46a2ec6b47d2a20bfec1d1478ceed692a9fe2522720c",
+  "apk_url": "https://aka.doubaocdn.com/s/jv86aletNj",
+  "sha256": "c27ec8cc1a2652b0e67d23e05eefa4b64906e61ab3382a2fa875ababddb2f741",
   "size": 46500966,
   "notes": "底栏三级降级兜底：Compose 液态玻璃底座用 onDrawSurface 真实绘制作为健康信号，3 秒未绘制切普通背景版，非 blur 版也失败或 ComposeView 挂载失败时恢复 HTML 底栏；WebView 重建后重新上报 ready。41 条商业应用补齐增量 official-apk.js（25 DIRECT / 16 WEBVIEW，无空值），详情页统一 withApk 读取，安装按钮按直链、内嵌官网页、浏览器三级判定；内嵌页新增 8 秒未拦到 APK 的兜底。",
   "notes_en": "Three-level bottom-bar fallback: the Compose liquid-glass surface reports health only when onDrawSurface actually runs; after 3 seconds it switches to a plain background bar, and if that also fails or ComposeView cannot mount, the HTML bar is restored; WebView rebuilds re-report ready. All 41 commercial apps now have an incremental official-apk.js (25 DIRECT / 16 WEBVIEW, no gaps), detail pages read through withApk, and the install CTA follows direct link, embedded official page, browser order; the embedded page now falls back after 8 seconds without an APK."
