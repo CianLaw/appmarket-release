@@ -1,11 +1,12 @@
 {
-  "tag": "v4.4.1",
-  "versionCode": 4401,
-  "versionName": "4.4.1",
-  "name": "AppMarket 4.4.1",
-  "apk_url": "https://aka.doubaocdn.com/s/jv86aletNj",
-  "sha256": "c27ec8cc1a2652b0e67d23e05eefa4b64906e61ab3382a2fa875ababddb2f741",
-  "size": 46500966,
-  "notes": "底栏三级降级兜底：Compose 液态玻璃底座用 onDrawSurface 真实绘制作为健康信号，3 秒未绘制切普通背景版，非 blur 版也失败或 ComposeView 挂载失败时恢复 HTML 底栏；WebView 重建后重新上报 ready。41 条商业应用补齐增量 official-apk.js（25 DIRECT / 16 WEBVIEW，无空值），详情页统一 withApk 读取，安装按钮按直链、内嵌官网页、浏览器三级判定；内嵌页新增 8 秒未拦到 APK 的兜底。",
-  "notes_en": "Three-level bottom-bar fallback: the Compose liquid-glass surface reports health only when onDrawSurface actually runs; after 3 seconds it switches to a plain background bar, and if that also fails or ComposeView cannot mount, the HTML bar is restored; WebView rebuilds re-report ready. All 41 commercial apps now have an incremental official-apk.js (25 DIRECT / 16 WEBVIEW, no gaps), detail pages read through withApk, and the install CTA follows direct link, embedded official page, browser order; the embedded page now falls back after 8 seconds without an APK."
+  "tag": "v5.1.0",
+  "versionCode": 5100,
+  "versionName": "5.1.0",
+  "name": "AppMarket 5.1.0",
+  "apk_url": "https://aka.doubaocdn.com/s/KPUoEsqY6T",
+  "sha256": "2a2c66d3c15ee21d2aea332abb3039e26f9d88fd02027274d88f48a924f41968",
+  "size": 48862090,
+  "minSdk": 33,
+  "notes": "AppMarket 5.1.0：检查更新、下载与安装全部留在应用内，不再跳转浏览器；应用商店内的应用也可直接应用内安装。新增独立 GitHub 开源项目列表，支持全站搜索、发行页 APK 下载、星标并同步回 GitHub。顶部导航改为吸顶毛玻璃，加入 ColorOS 17 柔性反馈、我的页右上角设置入口，以及完整的中英双语切换。",
+  "notes_en": "AppMarket 5.1.0: update checks, downloads and installs now stay inside the app with no browser jump; catalog apps also install in-app. A dedicated GitHub open-source list adds full-site search, APK downloads from Releases, and stars synced back to GitHub. The top bar is sticky frosted glass, with ColorOS 17 fluid feedback, a settings gear on Me, and full Chinese/English switching."
 }
