@@ -1,12 +1,15 @@
 {
-  "tag": "v5.1.2",
-  "versionCode": 5120,
-  "versionName": "5.1.2",
-  "name": "AppMarket 5.1.2",
-  "apk_url": "https://aka.doubaocdn.com/s/7bVTREd67L",
-  "sha256": "d76336559e6e850956d333f9211177cc671882c8344de04c9181adbafde1711e",
-  "size": 48907774,
+  "tag": "v5.1.3",
+  "versionCode": 5130,
+  "versionName": "5.1.3",
+  "name": "AppMarket 5.1.3",
+  "apk_url": "https://aka.doubaocdn.com/s/eBdDoVVo3e",
+  "apkUrl": "https://aka.doubaocdn.com/s/eBdDoVVo3e",
+  "sha256": "a003f2c87435a375c04fbe9340cb93d7308e0ab5f5a4bdd4ae84c9428e0f752f",
+  "size": 48891398,
   "minSdk": 33,
-  "notes": "AppMarket 5.1.2 修复版：原生底栏校准为胶囊 312×56dp、底座总高 64dp、底部 16dp + navigationBarsPadding 悬浮间距，居中且不再铺满屏幕或贴底；新增「界面缩放」0.80–1.30（步进 0.05，默认 1.00），Compose 与 WebView 同倍率即时缩放并持久化；0.80 时正文与底栏文字保底 11sp；移除全屏页面的 opacity/visibility 过渡并加入启动遮罩看门狗，修复启动与切 Tab 整页空白；中英双语、GitHub 开源列表、应用内更新与安装全部保留。",
-  "notes_en": "AppMarket 5.1.2 (fix build): the native dock is now a 312×56dp capsule on a 64dp base, centered with a 16dp + navigationBarsPadding floating gap instead of stretching edge-to-edge or sticking to the bottom. Added an Interface scale setting from 0.80 to 1.30 in 0.05 steps (default 1.00) that scales Compose and the WebView by the same factor instantly and persists it. Body text and dock labels keep an 11sp floor at 0.80. Removed full-page opacity/visibility transitions and added a boot-overlay watchdog to eliminate blank pages on launch and tab switches. Bilingual UI, the GitHub open-source list, in-app updates and in-app installs are unchanged."
+  "force": true,
+  "publishedAt": "2026-12-08T18:45:00+08:00",
+  "notes": "AppMarket 5.1.3 专修开场持续白闪：WebView 从双重 loadUrl 合并为仅一次加载；取消 onPageFinished 的 WebView.draw 截帧、8 秒快照兜底和滚动 6fps 抓帧；#boot 启动遮罩彻底隐藏，页面切换过渡全部禁用。底栏仍为 312×56dp 胶囊、64dp 底座、16dp+navigationBarsPadding 悬浮；界面缩放 0.80–1.30 同步 Compose 与 WebView。",
+  "notes_en": "AppMarket 5.1.3 fixes continuous white flashing at launch: the WebView was loading twice (MainActivity plus AndroidView attach). It now loads exactly once. Removed onPageFinished WebView.draw snapshot capture, the 8-second snapshot fallback, and scroll-triggered 6fps captures. The #boot overlay is fully hidden and page transitions are disabled. The 312×56dp capsule on a 64dp floating base and the 0.80–1.30 Compose/WebView interface scale are retained."
 }
