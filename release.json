@@ -1,12 +1,12 @@
 {
-  "tag": "v5.1.0",
-  "versionCode": 5100,
-  "versionName": "5.1.0",
-  "name": "AppMarket 5.1.0",
-  "apk_url": "https://aka.doubaocdn.com/s/JTpeNHSCWA",
-  "sha256": "3a15ec5f5e37e7ef56dc773156ce02117f94c8dfe6570a40b76d2ba8314a3bb8",
-  "size": 48889126,
+  "tag": "v5.1.1",
+  "versionCode": 5110,
+  "versionName": "5.1.1",
+  "name": "AppMarket 5.1.1",
+  "apk_url": "https://aka.doubaocdn.com/s/zGY5da6lVX",
+  "sha256": "56dad994eafbbeeb4c99467aa358d46c8a08a016119e177292c16a3cf9900b56",
+  "size": 48889610,
   "minSdk": 33,
-  "notes": "AppMarket 5.1.0：检查更新、下载与安装全部留在应用内，不再跳转浏览器；应用商店内的应用也可直接应用内安装。新增独立 GitHub 开源项目列表，支持全站搜索、发行页 APK 下载、星标并同步回 GitHub。顶部导航改为吸顶毛玻璃，加入 ColorOS 17 柔性反馈、我的页右上角设置入口，以及完整的中英双语切换。",
-  "notes_en": "AppMarket 5.1.0: update checks, downloads and installs now stay inside the app with no browser jump; catalog apps also install in-app. A dedicated GitHub open-source list adds full-site search, APK downloads from Releases, and stars synced back to GitHub. The top bar is sticky frosted glass, with ColorOS 17 fluid feedback, a settings gear on Me, and full Chinese/English switching."
+  "notes": "AppMarket 5.1.1 修复版：重写 WebView 合成层，移除全屏玻璃采样和页面的 will-change/整页位移过渡，解决启动白屏、首页高频闪烁、切换 Tab 后大面积空白、只露半张卡片的问题；加入首屏加载遮罩；320–340dp 宽度仍保持两列紧凑卡片。应用内更新、应用内安装、GitHub 开源列表、中英双语与吸顶毛玻璃全部保留。",
+  "notes_en": "AppMarket 5.1.1 (stability fix): reworked the WebView compositing layer, removed full-screen glass sampling and will-change/full-page transform transitions that caused launch whiteouts, constant home flicker, blank pages after tab switches, and half-card rendering. Added a boot overlay and kept two-column compact cards at 320–340dp. In-app updates, in-app installs, the GitHub open-source list, bilingual UI, and the sticky frosted header are unchanged."
 }
