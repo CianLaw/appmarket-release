@@ -7,6 +7,6 @@
   "sha256": "56dad994eafbbeeb4c99467aa358d46c8a08a016119e177292c16a3cf9900b56",
   "size": 48889610,
   "minSdk": 33,
-  "notes": "AppMarket 5.1.1 修复版：重写 WebView 合成层，移除全屏玻璃采样和页面的 will-change/整页位移过渡，解决启动白屏、首页高频闪烁、切换 Tab 后大面积空白、只露半张卡片的问题；加入首屏加载遮罩；320–340dp 宽度仍保持两列紧凑卡片。应用内更新、应用内安装、GitHub 开源列表、中英双语与吸顶毛玻璃全部保留。",
+  "notes": "AppMarket 5.1.1 修复版：重写网页合成层，移除全屏玻璃采样和页面的整页位移过渡，解决启动白屏、首页高频闪烁、切换标签页后大面积空白、只露半张卡片的问题；加入首屏加载遮罩；320 至 340 宽度仍保持两列紧凑卡片。应用内更新、应用内安装、GitHub 开源列表、中英双语与吸顶毛玻璃全部保留。",
   "notes_en": "AppMarket 5.1.1 (stability fix): reworked the WebView compositing layer, removed full-screen glass sampling and will-change/full-page transform transitions that caused launch whiteouts, constant home flicker, blank pages after tab switches, and half-card rendering. Added a boot overlay and kept two-column compact cards at 320–340dp. In-app updates, in-app installs, the GitHub open-source list, bilingual UI, and the sticky frosted header are unchanged."
 }
