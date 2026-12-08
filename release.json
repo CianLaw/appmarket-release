@@ -3,9 +3,9 @@
   "versionCode": 5120,
   "versionName": "5.1.2",
   "name": "AppMarket 5.1.2",
-  "apk_url": "https://aka.doubaocdn.com/s/d2OZ65yUkO",
-  "sha256": "5b6ec091dea41fd9c0e16ff1f2eca8ad1f5f60b0b09faadba252fba1bbcc9a06",
-  "size": 48907702,
+  "apk_url": "https://aka.doubaocdn.com/s/N3DZgKkIIO",
+  "sha256": "e52ac39f63495acecb21c431cc7cb17231ac967e6539b6f0a3a6b4979a0a784e",
+  "size": 48907774,
   "minSdk": 33,
   "notes": "AppMarket 5.1.2 修复版：原生底栏校准为胶囊 312×56dp、底座总高 64dp、底部 16dp + navigationBarsPadding 悬浮间距，居中且不再铺满屏幕或贴底；新增「界面缩放」0.80–1.30（步进 0.05，默认 1.00），Compose 与 WebView 同倍率即时缩放并持久化；0.80 时正文与底栏文字保底 11sp；移除全屏页面的 opacity/visibility 过渡并加入启动遮罩看门狗，修复启动与切 Tab 整页空白；中英双语、GitHub 开源列表、应用内更新与安装全部保留。",
   "notes_en": "AppMarket 5.1.2 (fix build): the native dock is now a 312×56dp capsule on a 64dp base, centered with a 16dp + navigationBarsPadding floating gap instead of stretching edge-to-edge or sticking to the bottom. Added an Interface scale setting from 0.80 to 1.30 in 0.05 steps (default 1.00) that scales Compose and the WebView by the same factor instantly and persists it. Body text and dock labels keep an 11sp floor at 0.80. Removed full-page opacity/visibility transitions and added a boot-overlay watchdog to eliminate blank pages on launch and tab switches. Bilingual UI, the GitHub open-source list, in-app updates and in-app installs are unchanged."
